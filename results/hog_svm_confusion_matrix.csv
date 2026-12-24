@@ -1,0 +1,5 @@
+true \ pred,Glioma,Meningioma,No Tumor,Pituitary Tumor
+Glioma,160,9,0,0
+Meningioma,11,145,4,10
+No Tumor,0,5,173,1
+Pituitary Tumor,0,3,1,181

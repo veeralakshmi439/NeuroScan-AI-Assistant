@@ -1,0 +1,174 @@
+{
+  "navLabel": "Help & Support",
+  "title": "Help & Support",
+  "subtitle": "Frequently asked questions, step-by-step user guides, and support requests.",
+  "faqTitle": "A. Frequently Asked Questions",
+  "faqs": [
+    {
+      "q": "How do I upload an MRI scan?",
+      "a": "Open 'Upload MRI Scan' from the left sidebar. Doctors select a registered patient first, then drag and drop or browse for an image file. Patients can upload directly to their own record."
+    },
+    {
+      "q": "Which MRI image formats are supported?",
+      "a": "Standard 2D image formats supported by the server pipeline include PNG, JPG/JPEG, BMP, and TIFF. DICOM and NIfTI are enabled only when optional readers are installed on the backend."
+    },
+    {
+      "q": "How can I view my MRI analysis?",
+      "a": "After analysis finishes, you are taken to MRI Analysis automatically. You can also open any previous scan from Analysis History or My Scans."
+    },
+    {
+      "q": "What does the AI confidence score mean?",
+      "a": "It measures how strongly the classification model supports its predicted class relative to the images it trained on. It is NOT the percentage chance that a patient has a disease."
+    },
+    {
+      "q": "What is Grad-CAM?",
+      "a": "Grad-CAM generates a color attention map (blue = lower, yellow = medium, red = higher) showing which image areas influenced the model prediction. It is not a confirmed tumor segmentation mask."
+    },
+    {
+      "q": "How can I download my MRI report?",
+      "a": "Open the MRI Analysis or AI Review Summary page and click the PDF download button. Doctors get a Professional MRI Report and patients get a Patient-Friendly MRI Report."
+    },
+    {
+      "q": "How can I view my previous MRI scans?",
+      "a": "Patients can open 'Previous MRI Scans' in the sidebar to upload and view scans from earlier hospitals. Authorized doctors can see them inside the patient's profile."
+    },
+    {
+      "q": "Why was my uploaded image rejected?",
+      "a": "Images are checked before AI inference. Blank images, single-color images, drawings, geometric shapes, charts, documents, bright color photos, or corrupted files are rejected for safety."
+    },
+    {
+      "q": "How do I change the application language?",
+      "a": "Use the language dropdown in the top-right header to switch between English, Telugu, and Hindi immediately without refreshing."
+    },
+    {
+      "q": "How do I switch between Dark Mode and Light Mode?",
+      "a": "Click the Sun/Moon icon in the top-right header. Your theme preference is saved separately for each user account."
+    }
+  ],
+  "guideTitle": "B. User Guide",
+  "doctorGuideTitle": "Doctor Guide",
+  "doctorGuide": [
+    "Sign in using your Doctor account credentials.",
+    "Register a patient from 'Register New Patient' (email and phone are optional).",
+    "Select a patient and upload a valid brain MRI scan from 'Upload MRI Scan'.",
+    "Review the classification result, class probabilities, and flagged slices in 'MRI Analysis'.",
+    "Inspect the side-by-side Original MRI and Grad-CAM attention overlay.",
+    "Click 'Download Professional MRI Report (PDF)' for a printable 2-page report.",
+    "Open any patient's profile to view their current scans and previous hospital MRI scans."
+  ],
+  "patientGuideTitle": "Patient Guide",
+  "patientGuide": [
+    "Sign in using your Patient account credentials.",
+    "Open 'Previous MRI Scans' and click '+ Add Previous Scan' to store scans from earlier hospitals.",
+    "View both your current scans and historical hospital scans in your scan history.",
+    "Use 'MRI Comparison' to view a previous scan and current scan side by side.",
+    "Open any analyzed scan and click 'Download My MRI Report (PDF)' for a simple summary.",
+    "Switch between English, Telugu, and Hindi from the top-right language dropdown."
+  ],
+  "contactTitle": "C. Contact Support",
+  "contactNote": "Support requests are saved securely in your account history. Email dispatch is not configured in this local workspace.",
+  "subject": "Subject",
+  "subjectPlaceholder": "Brief summary of your issue",
+  "category": "Issue Category",
+  "categories": {
+    "Login problem": "Login problem",
+    "MRI upload problem": "MRI upload problem",
+    "AI analysis problem": "AI analysis problem",
+    "Report download problem": "Report download problem",
+    "Technical issue": "Technical issue",
+    "Other": "Other"
+  },
+  "description": "Description",
+  "descPlaceholder": "Describe the issue clearly (minimum 10 characters)...",
+  "attachment": "Optional Attachment (PNG, JPG, PDF, TXT — max 10 MB)",
+  "submit": "Submit Support Request",
+  "submitting": "Submitting...",
+  "submitSuccess": "Support request saved successfully with status 'Submitted'.",
+  "historyTitle": "D. Support Request History",
+  "noRequests": "No support requests submitted yet.",
+  "statuses": {
+    "Submitted": "Submitted",
+    "In Progress": "In Progress",
+    "Resolved": "Resolved"
+  },
+  "previous": {
+    "navLabel": "Previous MRI Scans",
+    "title": "Previous MRI Scans",
+    "subtitle": "Upload and manage historical MRI scans from earlier hospitals or diagnostic centres.",
+    "addBtn": "+ Add Previous Scan",
+    "formTitle": "Add Previous Hospital MRI Scan",
+    "formNote": "Stored separately as a 'Historical / Previous Hospital Scan'. AI disease classification is NOT run automatically.",
+    "scanDate": "Original Scan Date (optional)",
+    "hospital": "Previous Hospital / Diagnostic Centre (optional)",
+    "hospitalPlaceholder": "e.g. City Imaging Centre",
+    "modality": "Scan Type / Modality (optional)",
+    "sequence": "MRI Sequence (optional)",
+    "sequencePlaceholder": "e.g. Axial T1 / T2 / FLAIR",
+    "bodyRegion": "Body Region",
+    "prevReport": "Previous Hospital Report (optional — PDF, PNG, JPG, TXT)",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Any context or notes about this earlier scan...",
+    "scanFile": "MRI Scan File *",
+    "saveBtn": "Save Previous Scan",
+    "saving": "Saving...",
+    "savedMsg": "Previous MRI scan saved as a historical record.",
+    "empty": "No previous MRI scans have been added yet.",
+    "emptyDesc": "Click '+ Add Previous Scan' to keep historical scans organized alongside your current records.",
+    "badge": "Historical / Previous Hospital Scan",
+    "currentBadge": "Current Scan",
+    "originalDate": "Original Scan Date",
+    "uploadedDate": "Uploaded Date",
+    "hospitalLbl": "Hospital",
+    "view": "View",
+    "downloadReport": "Hospital Report",
+    "compare": "Compare",
+    "analyzeBtn": "Analyze Historical Scan",
+    "analyzing": "Analyzing...",
+    "analyzedTag": "AI-Assisted Review Saved",
+    "viewAiReport": "View AI Report",
+    "delete": "Delete",
+    "close": "Close",
+    "doctorSectionTitle": "Previous Hospital MRI Scans (Historical Records)",
+    "doctorEmpty": "No previous hospital MRI scans uploaded by this patient yet.",
+    "unlinkedHint": "When linked to your doctor's record, your doctor can review these historical scans too."
+  },
+  "compare": {
+    "navLabel": "MRI Comparison",
+    "title": "MRI Comparison",
+    "subtitle": "View a previous hospital MRI scan side by side with a current analyzed MRI scan.",
+    "prevSelect": "Previous MRI Scan (Historical)",
+    "currSelect": "Current MRI Scan",
+    "choosePrev": "Select a previous scan...",
+    "chooseCurr": "Select a current scan...",
+    "nonePrev": "No previous hospital scans available yet.",
+    "noneCurr": "No analyzed current scans available yet.",
+    "prevHeader": "Previous Hospital Scan",
+    "currHeader": "Current MRI Scan",
+    "note": "Side-by-side viewing only. Differences between scanners, MRI sequences, slice angles, and contrast settings can affect image appearance. Do not interpret visual differences as tumor growth, reduction, or disappearance without qualified radiologist evaluation."
+  },
+  "camera": {
+    "galleryBtn": "Upload from Gallery",
+    "captureBtn": "Capture Using Camera",
+    "openCamera": "Open Camera",
+    "modalTitle": "Capture MRI Scan Image",
+    "takePhoto": "Capture Image",
+    "switchCamera": "Switch Camera",
+    "flash": "Flash",
+    "flashOn": "Flash On",
+    "flashOff": "Flash Off",
+    "retake": "Retake",
+    "useImage": "Use This Image",
+    "cancel": "Cancel",
+    "nativeCameraBtn": "Use Device Camera App",
+    "permissionRequired": "Camera permission is required to capture an image. Please allow camera access when prompted.",
+    "accessDenied": "Camera access was denied. Please enable camera permissions in your browser settings or use Gallery upload instead.",
+    "notAvailable": "Live camera preview is not available on this device or browser. You can upload from Gallery or use the device camera app below.",
+    "filmNotice": "Original MRI image or DICOM export from the hospital is preferred for reliable analysis. Camera photographs of a film or screen may have glare, reflections, distortion, or cropping.",
+    "starting": "Starting camera...",
+    "capturedPreview": "Captured image preview",
+    "uploadReady": "Image ready for validation and upload.",
+    "invalidImage": "Invalid image. Please capture a clear brain MRI scan.",
+    "uploadSuccess": "Image uploaded successfully.",
+    "uploadFailed": "Image upload failed. Please try again."
+  }
+}

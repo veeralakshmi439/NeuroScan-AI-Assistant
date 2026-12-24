@@ -1,0 +1,126 @@
+{
+  "evaluated_at": "2026-12-23T17:35:03.067805+00:00",
+  "architecture": "hog_pca_svm",
+  "model_name": "hog8100_pca300_rbf_c5_robustaug",
+  "training_mode": "Dalal-Triggs HOG (8,100) + StandardScaler + PCA(300) + RBF-SVM (C=5.0, balanced, robust aug) with sklearn 1.9.1",
+  "checkpoint": "C:\\Users\\satya\\Desktop\\Brain MRI Review Assistant\\model_weights\\hog_pca_svm_model.joblib",
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "test_samples": 703,
+  "val_accuracy": 0.9461,
+  "val_f1_macro": 0.9413,
+  "accuracy": 0.9289,
+  "precision_macro": 0.9278,
+  "recall_macro": 0.9275,
+  "f1_macro": 0.9273,
+  "roc_auc_ovr_macro": 0.9901,
+  "log_loss": 0.2329,
+  "confusion_matrix": [
+    [
+      158,
+      10,
+      0,
+      1
+    ],
+    [
+      10,
+      143,
+      7,
+      10
+    ],
+    [
+      2,
+      3,
+      173,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      179
+    ]
+  ],
+  "per_class_report": {
+    "glioma": {
+      "precision": 0.9239766081871345,
+      "recall": 0.9349112426035503,
+      "f1-score": 0.9294117647058824,
+      "support": 169.0
+    },
+    "meningioma": {
+      "precision": 0.89937106918239,
+      "recall": 0.8411764705882353,
+      "f1-score": 0.8693009118541033,
+      "support": 170.0
+    },
+    "notumor": {
+      "precision": 0.9505494505494505,
+      "recall": 0.9664804469273743,
+      "f1-score": 0.9584487534626038,
+      "support": 179.0
+    },
+    "pituitary": {
+      "precision": 0.93717277486911,
+      "recall": 0.9675675675675676,
+      "f1-score": 0.9521276595744681,
+      "support": 185.0
+    },
+    "accuracy": 0.9288762446657184,
+    "macro avg": {
+      "precision": 0.9277674756970212,
+      "recall": 0.9275339319216819,
+      "f1-score": 0.9273222723992645,
+      "support": 703.0
+    },
+    "weighted avg": {
+      "precision": 0.9282652112998137,
+      "recall": 0.9288762446657184,
+      "f1-score": 0.9282470656352411,
+      "support": 703.0
+    }
+  },
+  "error_observations": {
+    "glioma": {
+      "true_positives": 158,
+      "false_positives": 13,
+      "false_negatives": 11
+    },
+    "meningioma": {
+      "true_positives": 143,
+      "false_positives": 16,
+      "false_negatives": 27
+    },
+    "notumor": {
+      "true_positives": 173,
+      "false_positives": 9,
+      "false_negatives": 6
+    },
+    "pituitary": {
+      "true_positives": 179,
+      "false_positives": 12,
+      "false_negatives": 6
+    }
+  },
+  "binary_screening": {
+    "definition": "abnormal = any predicted class other than 'notumor'",
+    "true_positives": 515,
+    "true_negatives": 173,
+    "false_positives": 6,
+    "false_negatives": 9,
+    "sensitivity_recall": 0.9828,
+    "specificity": 0.9665
+  },
+  "uncertainty_thresholds": {
+    "conf_threshold": 0.7,
+    "margin_threshold": 0.2,
+    "confident_count": 913,
+    "uncertain_count": 33,
+    "confident_accuracy": 0.9628
+  },
+  "split_note": "Similarity-grouped dHash (Hamming <= 1) stratified split from ml_evaluation (0 group overlap across train/val/test)."
+}

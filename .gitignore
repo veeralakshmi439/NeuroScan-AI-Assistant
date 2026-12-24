@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+*.env
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+*.pem
+*.key
+secrets.json
+
+# Data & Runtime Artifacts
+dataset/*
+!dataset/README.md
+model_weights/*.pt
+model_weights/*.pth
+model_weights/*.onnx
+model_weights/*.joblib
+model_weights/*.pkl
+!model_weights/README.md
+backend/data/uploads/*
+backend/data/results/*
+backend/data/history.json
+backend/data/users.json
+backend/data/sessions.json
+backend/data/uploads_index.json
+backend/data/*.db
+backend/data/*.db-*
+backend/data/*.sqlite
+backend/data/*.sqlite3
+!backend/data/.gitkeep
+
+# Temporary & Log Files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.github/modernize/

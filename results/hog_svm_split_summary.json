@@ -1,0 +1,61 @@
+{
+  "random_seed": 42,
+  "split_method": "dhash_hamming1_grouped_stratified_70_15_15",
+  "stale_files_cleaned": 866,
+  "raw_total_images": 5712,
+  "raw_class_counts": {
+    "glioma": 1321,
+    "meningioma": 1339,
+    "notumor": 1595,
+    "pituitary": 1457
+  },
+  "exact_duplicates_removed": 191,
+  "corrupted_images": 0,
+  "unique_total_images": 5521,
+  "unique_class_counts": {
+    "glioma": 1321,
+    "meningioma": 1333,
+    "notumor": 1422,
+    "pituitary": 1445
+  },
+  "unique_dhash_groups": 4300,
+  "multi_image_dhash_groups": 399,
+  "cross_class_dhash_groups": 35,
+  "group_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "count": 3872,
+      "ratio": 0.7013,
+      "class_counts": {
+        "glioma": 935,
+        "meningioma": 968,
+        "notumor": 944,
+        "pituitary": 1025
+      }
+    },
+    "val": {
+      "count": 946,
+      "ratio": 0.1713,
+      "class_counts": {
+        "glioma": 217,
+        "meningioma": 195,
+        "notumor": 299,
+        "pituitary": 235
+      }
+    },
+    "test": {
+      "count": 703,
+      "ratio": 0.1273,
+      "class_counts": {
+        "glioma": 169,
+        "meningioma": 170,
+        "notumor": 179,
+        "pituitary": 185
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "evaluated_at": "2026-12-23T07:26:40.144101+00:00",
+  "architecture": "resnet18",
+  "training_mode": "Frozen ImageNet ResNet18 backbone + trained 4-class linear head (local CPU)",
+  "checkpoint": "C:\\Users\\satya\\Desktop\\Brain MRI Review Assistant\\model_weights\\best_model.pt",
+  "checkpoint_epoch": 84,
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "deduplication_report": {
+    "raw_images": 5712,
+    "corrupt_images": 0,
+    "dropped_cross_class_conflicts": 0,
+    "dropped_exact_duplicates": 191,
+    "total_valid_unique": 5521
+  },
+  "test_samples": 829,
+  "accuracy": 0.9035,
+  "precision_macro": 0.9027,
+  "recall_macro": 0.9014,
+  "f1_macro": 0.9018,
+  "confusion_matrix": [
+    [
+      170,
+      27,
+      1,
+      0
+    ],
+    [
+      15,
+      167,
+      5,
+      13
+    ],
+    [
+      1,
+      4,
+      206,
+      3
+    ],
+    [
+      2,
+      9,
+      0,
+      206
+    ]
+  ],
+  "per_class_report": {
+    "glioma": {
+      "precision": 0.9042553191489362,
+      "recall": 0.8585858585858586,
+      "f1-score": 0.8808290155440415,
+      "support": 198.0
+    },
+    "meningioma": {
+      "precision": 0.8067632850241546,
+      "recall": 0.835,
+      "f1-score": 0.8206388206388207,
+      "support": 200.0
+    },
+    "notumor": {
+      "precision": 0.9716981132075472,
+      "recall": 0.9626168224299065,
+      "f1-score": 0.9671361502347418,
+      "support": 214.0
+    },
+    "pituitary": {
+      "precision": 0.9279279279279279,
+      "recall": 0.9493087557603687,
+      "f1-score": 0.9384965831435079,
+      "support": 217.0
+    },
+    "accuracy": 0.9034981905910736,
+    "macro avg": {
+      "precision": 0.9026611613271415,
+      "recall": 0.9013778591940335,
+      "f1-score": 0.9017751423902779,
+      "support": 829.0
+    },
+    "weighted avg": {
+      "precision": 0.904341335082142,
+      "recall": 0.9034981905910736,
+      "f1-score": 0.9036825137489267,
+      "support": 829.0
+    }
+  },
+  "error_observations": {
+    "glioma": {
+      "true_positives": 170,
+      "false_positives": 18,
+      "false_negatives": 28
+    },
+    "meningioma": {
+      "true_positives": 167,
+      "false_positives": 40,
+      "false_negatives": 33
+    },
+    "notumor": {
+      "true_positives": 206,
+      "false_positives": 6,
+      "false_negatives": 8
+    },
+    "pituitary": {
+      "true_positives": 206,
+      "false_positives": 16,
+      "false_negatives": 11
+    }
+  },
+  "binary_screening": {
+    "definition": "abnormal = any predicted class other than 'notumor'",
+    "true_positives": 609,
+    "true_negatives": 206,
+    "false_positives": 8,
+    "false_negatives": 6,
+    "sensitivity_recall": 0.9902,
+    "specificity": 0.9626
+  },
+  "split_note": "Stratified MD5-deduplicated image-level split (no patient IDs exist in the source dataset). For higher accuracy via full end-to-end fine-tuning, run ai/notebooks/03_model_training.ipynb on a Colab GPU."
+}

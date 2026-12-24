@@ -1,0 +1,265 @@
+{
+  "experiment_note": "Independent ml_evaluation run (fit strictly on train split, selected on val split, evaluated once on untouched test split).",
+  "model_summary": {
+    "selected_model_name": "hog8100_pca300_rbf_c5_robustaug",
+    "fit_scope": "train_split_only",
+    "feature_dim": 8100,
+    "pca_components": 300,
+    "pca_explained_variance_sum": 0.683,
+    "val_results": {
+      "hog8100_pca300_rbf_c5_noaug": {
+        "train_augmentation": "none",
+        "pca_components": 300,
+        "svm_kernel": "rbf",
+        "svm_C": 5.0,
+        "val_accuracy": 0.9239,
+        "val_macro_f1": 0.9156,
+        "val_log_loss": 0.2037,
+        "fit_eval_seconds": 13.08
+      },
+      "hog8100_pca300_rbf_c5_flipaug": {
+        "train_augmentation": "flip",
+        "pca_components": 300,
+        "svm_kernel": "rbf",
+        "svm_C": 5.0,
+        "val_accuracy": 0.9493,
+        "val_macro_f1": 0.9444,
+        "val_log_loss": 0.1352,
+        "fit_eval_seconds": 40.06
+      },
+      "hog8100_pca300_rbf_c3_robustaug": {
+        "train_augmentation": "robust",
+        "pca_components": 300,
+        "svm_kernel": "rbf",
+        "svm_C": 3.0,
+        "val_accuracy": 0.9598,
+        "val_macro_f1": 0.956,
+        "val_log_loss": 0.1435,
+        "fit_eval_seconds": 262.48
+      },
+      "hog8100_pca300_rbf_c5_robustaug": {
+        "train_augmentation": "robust",
+        "pca_components": 300,
+        "svm_kernel": "rbf",
+        "svm_C": 5.0,
+        "val_accuracy": 0.963,
+        "val_macro_f1": 0.9594,
+        "val_log_loss": 0.1406,
+        "fit_eval_seconds": 251.09
+      }
+    },
+    "val_threshold_tuning": {
+      "chosen": {
+        "conf_threshold": 0.7,
+        "margin_threshold": 0.2,
+        "confident_count": 908,
+        "uncertain_count": 38,
+        "confident_accuracy": 0.9714
+      },
+      "grid": [
+        {
+          "conf_threshold": 0.6,
+          "margin_threshold": 0.15,
+          "confident_count": 921,
+          "uncertain_count": 25,
+          "confident_accuracy": 0.9707
+        },
+        {
+          "conf_threshold": 0.6,
+          "margin_threshold": 0.2,
+          "confident_count": 921,
+          "uncertain_count": 25,
+          "confident_accuracy": 0.9707
+        },
+        {
+          "conf_threshold": 0.65,
+          "margin_threshold": 0.15,
+          "confident_count": 912,
+          "uncertain_count": 34,
+          "confident_accuracy": 0.9715
+        },
+        {
+          "conf_threshold": 0.65,
+          "margin_threshold": 0.2,
+          "confident_count": 912,
+          "uncertain_count": 34,
+          "confident_accuracy": 0.9715
+        },
+        {
+          "conf_threshold": 0.7,
+          "margin_threshold": 0.15,
+          "confident_count": 908,
+          "uncertain_count": 38,
+          "confident_accuracy": 0.9714
+        },
+        {
+          "conf_threshold": 0.7,
+          "margin_threshold": 0.2,
+          "confident_count": 908,
+          "uncertain_count": 38,
+          "confident_accuracy": 0.9714
+        },
+        {
+          "conf_threshold": 0.75,
+          "margin_threshold": 0.15,
+          "confident_count": 893,
+          "uncertain_count": 53,
+          "confident_accuracy": 0.9731
+        },
+        {
+          "conf_threshold": 0.75,
+          "margin_threshold": 0.2,
+          "confident_count": 893,
+          "uncertain_count": 53,
+          "confident_accuracy": 0.9731
+        }
+      ]
+    },
+    "model_path": "models\\experimental_hog_pca_svm.joblib"
+  },
+  "split_summary": {
+    "random_seed": 42,
+    "split_method": "dhash_hamming1_grouped_stratified_70_15_15",
+    "stale_files_cleaned": 866,
+    "raw_total_images": 5712,
+    "raw_class_counts": {
+      "glioma": 1321,
+      "meningioma": 1339,
+      "notumor": 1595,
+      "pituitary": 1457
+    },
+    "exact_duplicates_removed": 191,
+    "corrupted_images": 0,
+    "unique_total_images": 5521,
+    "unique_class_counts": {
+      "glioma": 1321,
+      "meningioma": 1333,
+      "notumor": 1422,
+      "pituitary": 1445
+    },
+    "unique_dhash_groups": 4300,
+    "multi_image_dhash_groups": 399,
+    "cross_class_dhash_groups": 35,
+    "group_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "splits": {
+      "train": {
+        "count": 3872,
+        "ratio": 0.7013,
+        "class_counts": {
+          "glioma": 935,
+          "meningioma": 968,
+          "notumor": 944,
+          "pituitary": 1025
+        }
+      },
+      "val": {
+        "count": 946,
+        "ratio": 0.1713,
+        "class_counts": {
+          "glioma": 217,
+          "meningioma": 195,
+          "notumor": 299,
+          "pituitary": 235
+        }
+      },
+      "test": {
+        "count": 703,
+        "ratio": 0.1273,
+        "class_counts": {
+          "glioma": 169,
+          "meningioma": 170,
+          "notumor": 179,
+          "pituitary": 185
+        }
+      }
+    }
+  },
+  "overall_test_metrics": {
+    "total_test_images": 703,
+    "correct_predictions": 659,
+    "incorrect_predictions": 44,
+    "accuracy": 0.9374,
+    "macro_precision": 0.9363,
+    "macro_recall": 0.9361,
+    "macro_f1": 0.936,
+    "weighted_precision": 0.9369,
+    "weighted_recall": 0.9374,
+    "weighted_f1": 0.937,
+    "roc_auc_ovr_macro": 0.9905,
+    "log_loss": 0.2241
+  },
+  "per_class_metrics": {
+    "Glioma": {
+      "precision": 0.9357,
+      "recall": 0.9467,
+      "f1_score": 0.9412,
+      "support": 169,
+      "per_class_accuracy": 0.9467
+    },
+    "Meningioma": {
+      "precision": 0.8951,
+      "recall": 0.8529,
+      "f1_score": 0.8735,
+      "support": 170,
+      "per_class_accuracy": 0.8529
+    },
+    "No Tumor": {
+      "precision": 0.9719,
+      "recall": 0.9665,
+      "f1_score": 0.9692,
+      "support": 179,
+      "per_class_accuracy": 0.9665
+    },
+    "Pituitary Tumor": {
+      "precision": 0.9427,
+      "recall": 0.9784,
+      "f1_score": 0.9602,
+      "support": 185,
+      "per_class_accuracy": 0.9784
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Glioma",
+      "Meningioma",
+      "No Tumor",
+      "Pituitary Tumor"
+    ],
+    "matrix": [
+      [
+        160,
+        9,
+        0,
+        0
+      ],
+      [
+        11,
+        145,
+        4,
+        10
+      ],
+      [
+        0,
+        5,
+        173,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        181
+      ]
+    ]
+  },
+  "error_analysis_summary": {
+    "no_tumor_false_positives": 6,
+    "tumor_false_negatives_as_no_tumor": 5,
+    "glioma_meningioma_confusion": 20,
+    "high_confidence_errors_ge_80pct": 27
+  }
+}
