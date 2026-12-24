@@ -146,3 +146,11 @@ python -m pytest mars-shot-x/backend/tests/test_api.py -v
 - **Deterministic summaries.** Review reports are generated from a strict Python template backed only by actual inference outputs—zero paid LLM calls or hallucinated findings.
 - **Upload security.** Files are size-checked, extension-checked, pixel-decoded via Pillow, stored with UUID filenames (no path traversal), and automatically cleaned up after inference (`CLEANUP_UPLOADS=true`).
 - **Known limitations:** 2D classification only; no patient IDs for patient-level split verification; unspecified upstream dataset license; unvalidated on external scanners/sequences.
+
+## 8. Team & Contributions
+
+| Role | Member | GitHub | Key Areas |
+| --- | --- | --- | --- |
+| **Frontend** | Venkata Sai | https://github.com/Venkatasai83744  | React + Vite dashboard, pages, components, API client (`frontend/`) |
+| **Backend** | Bhanu Priya | https://github.com/Pasupuletibhanupriya | FastAPI API, upload validation, inference service, storage & tests (`backend/`) |
+| **AI / ML** | Veeralakshmi |https://github.com/veeralakshmi439 | Dataset exploration, preprocessing, model training & evaluation (`ai/`, `results/`) |
